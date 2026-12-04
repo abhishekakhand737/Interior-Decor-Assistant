@@ -128,20 +128,25 @@ Two types of inquiry forms:
 ```text
 INTERIOR-DECOR/
 │
-├── app.py
-├── requirements.txt
-├── README.md
+├── .streamlit/
+│   └── config.toml
 │
 ├── data/
 │   └── sample_designs.csv
 │
-├── assets/
-│   └── images/
+├── services/
+│   ├── catalogue.py
+│   ├── email_service.py
+│   ├── gemini_service.py
+│   ├── images.py
+│   └── sheets.py
 │
-├── .streamlit/
-│   └── secrets.toml.example
-│
-└── .gitignore
+├── .gitignore
+├── README.md
+├── admin.py
+├── app.py
+├── requirements.txt
+└── views.py
 ```
 
 *The structure above represents the intended project organization; filenames may vary with the actual repository.*
